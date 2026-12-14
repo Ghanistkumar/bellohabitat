@@ -180,7 +180,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     description: "End-to-end architectural planning for luxury private residences, farmhouses, and commercial institutions, combining passive cooling, daylight studies, and regional context.",
     deliverables: ["Schematic Masterplanning", "3D Architectural Visualization", "Structural & MEP Coordination", "Municipal & Bye-law Compliance"],
     craftDetails: "Harmonizing contemporary concrete, glass, and steel with custom tactile wooden screens and cantilevered porticos.",
-    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+    image: "Architecture Residential 1.jpg",
     accentNote: "Studio Practice"
   },
   {
@@ -192,7 +192,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     description: "Bespoke spatial design encompassing custom layouts, acoustic warmth, lighting design, curated stone finishes, and tailored furniture configurations.",
     deliverables: ["Comprehensive Layout Blueprints", "Material & Finish Schedules", "Custom Lighting Layouts", "Bespoke Millwork Details"],
     craftDetails: "Integrating custom Vaastukalaa millwork seamlessly into modern, minimalist interior backdrops.",
-    image: "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=1200&q=80",
+    image: "Interior Residential 18.jpg",
     accentNote: "Bespoke Habitation"
   },
   {
@@ -204,7 +204,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     description: "Crafting contemplative exterior environments that extend indoor living into nature, featuring native flora, sandstone paving, and shaded verandas.",
     deliverables: ["Courtyard & Terrace Design", "Native Flora Selection", "Water Feature Engineering", "External Illumination Plans"],
     craftDetails: "Teakwood pergolas, outdoor swings, and carved stone-wood water spouts reflecting traditional Gujarati courtyards.",
-    image: "https://images.unsplash.com/photo-1558036117-15d82a90b9b1?auto=format&fit=crop&w=1200&q=80",
+    image: "Landscape 4.jpg",
     accentNote: "Biophilic Living"
   },
   {
@@ -216,20 +216,8 @@ export const SERVICES_DATA: ServiceItem[] = [
     description: "Scientific analysis of energy vectors, cardinal directions, and elemental balance (Panchabhuta) seamlessly woven into modern architectural layouts.",
     deliverables: ["Compass & Grid Energy Mapping", "Zonal Element Rectification", "Brahmasthan Openness Design", "Entrance & Functional Zoning"],
     craftDetails: "Implementing Vastu alignments organically without forcing awkward or regressive architectural geometries.",
-    image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
+    image: "MahaVaastu.jpg",
     accentNote: "Sacred Spatial Geometry"
-  },
-  {
-    id: "architectural-works",
-    name: "Architectural Works & Facades",
-    division: "bello",
-    divisionLabel: "Bello Habitat Consultancy",
-    tagline: "Engineered building envelopes with artisanal character.",
-    description: "Specialized exterior envelope construction including ventilated rain-screens, terracotta louvers, custom brise-soleil, and monolithic stone cladding.",
-    deliverables: ["Facade Detail Drawings", "Thermal Performance Engineering", "Material Weathering Analysis", "On-Site Installation Supervision"],
-    craftDetails: "Hand-finished teak slats and weather-treated wooden louvers integrated into high-performance glass facades.",
-    image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80",
-    accentNote: "Engineered Envelope"
   },
   {
     id: "renovation-pm",
@@ -240,7 +228,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     description: "Structural retrofitting, space re-planning, and complete modernization of existing homes and bungalows while honoring original character.",
     deliverables: ["Structural Feasibility Audits", "Phased Demolition & Reconstruction", "Services Modernization (Plumbing/HVAC)", "Finishing Quality Audits"],
     craftDetails: "Restoring aged wood elements, re-incorporating vintage carvings into minimalist contemporary frames.",
-    image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    image: "Interior Residential 14.jpg",
     accentNote: "Adaptive Reuse"
   },
   {
@@ -252,7 +240,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     description: "Distinguished workplace environments and high-end boutique retail spaces that command brand prestige, ergonomic excellence, and acoustic balance.",
     deliverables: ["Executive Boardroom Suites", "Acoustic Wall Paneling", "Reception Statement Installations", "Turnkey Commercial Fit-out"],
     craftDetails: "Architectural wood-fluted walls, brass-inlaid conference tables, and heritage reception backdrop panels.",
-    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
+    image: "Interior Commercial 1.jpg",
     accentNote: "Corporate Prestige"
   },
   {
@@ -264,7 +252,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     description: "Complete site representation safeguarding the client's interests through detailed BOQs, contractor auditing, daily site logs, and precision timelines.",
     deliverables: ["Comprehensive BOQ & Cost Control", "Contractor Procurement & Vetting", "Daily Quality & Safety Audits", "Milestone-Driven Handover"],
     craftDetails: "Ensuring zero compromise between 3D design intent, material grade, and final on-site craftsmanship execution.",
-    image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80",
+    image: "pmc.png",
     accentNote: "Execution Guardianship"
   },
 
@@ -278,7 +266,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     description: "Grand freestanding mandir structures and architectural shrine complexes executed in solid teak, marble, and brass, embodying divine proportions.",
     deliverables: ["Shikhar & Mandap Architecture", "Detailed Iconographic Carvings", "Concealed Warm Lighting Details", "Integrated Storage & Diya Drawers"],
     craftDetails: "Hand-chiseled peacocks, kalash crests, and fluted pillars crafted by master artisans with four decades of lineage.",
-    image: "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1200&q=80",
+    image: "temples3.jpeg",
     accentNote: "Sacred Sanctum"
   },
   {
@@ -290,80 +278,8 @@ export const SERVICES_DATA: ServiceItem[] = [
     description: "Custom wall-hung or floor-mounted mandirs engineered for contemporary homes, blending minimalist brass accents with ornate carved backdrops.",
     deliverables: ["Space-Optimized Layouts", "Ventilated Incense Channels", "Brass Inlays & Bells", "Treated Fire-Safe Finishes"],
     craftDetails: "Backlit jaali screens in Burma teakwood paired with brushed champagne brass bells and soft-closing storage.",
-    image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    image: "temples4.jpeg",
     accentNote: "Modern Devotion"
-  },
-  {
-    id: "wooden-swings",
-    name: "Wooden Swings / Jhula",
-    division: "Vaastukalaa",
-    divisionLabel: "Vaastukalaa Craft Division",
-    tagline: "The quintessential soul of Gujarati domestic living.",
-    description: "Handcrafted wooden swings suspended by cast brass or wrought-iron links, featuring turned sangeda spindles and ergonomic curved seating.",
-    deliverables: ["Solid CP Teak Plank Construction", "Hand-Turned Side Spindles", "Structural Ceiling Load Anchors", "Hand-Polished Natural Finishes"],
-    craftDetails: "Carved backrests featuring floral filigree, paired with brass peacock or elephant suspension chains.",
-    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80",
-    accentNote: "Heritage Heirloom"
-  },
-  {
-    id: "jharokhas",
-    name: "Carved Jharokhas & Wall Windows",
-    division: "Vaastukalaa",
-    divisionLabel: "Vaastukalaa Craft Division",
-    tagline: "Architectural overhangs and sculptural wall balconies.",
-    description: "Ornamental wooden balconies, mirror frames, and visual portals inspired by the royal architecture of Gujarat and Rajasthan.",
-    deliverables: ["Aged Teakwood Joinery", "Intricate Bracket Supports", "Antique Brass Hardware", "Custom Wall-Mount Structural Brackets"],
-    craftDetails: "Hand-carved mesh screens (jaalis) casting poetic geometric shadows across living rooms and foyers.",
-    image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80",
-    accentNote: "Architectural Portal"
-  },
-  {
-    id: "traditional-furniture",
-    name: "Traditional Sofas, Chairs & Consoles",
-    division: "Vaastukalaa",
-    divisionLabel: "Vaastukalaa Craft Division",
-    tagline: "Seating that carries historical grandeur into the contemporary salon.",
-    description: "Bespoke low-height seating, carved formal settees, solid wood dining tables, and entryway consoles engineered for lifetime longevity.",
-    deliverables: ["Mortise & Tenon Structural Joinery", "Custom Belgian Linen / Silk Upholstery", "Curved Armrests & Lion-Paw Legs", "Hand-Rubbed Matte Wax Sealant"],
-    craftDetails: "Each frame hand-shaped without modern synthetic veneers, allowing the genuine solid grain to age gracefully.",
-    image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80",
-    accentNote: "Living Room Heritage"
-  },
-  {
-    id: "rath-chariots",
-    name: "Rath / Traditional Chariots",
-    division: "Vaastukalaa",
-    divisionLabel: "Vaastukalaa Craft Division",
-    tagline: "Monuments on wheels crafted for festive temple processions.",
-    description: "Rare traditional woodwork expertise constructing ceremonial wooden raths, temple festival chariots, and palanquins with structural timber engineering.",
-    deliverables: ["Heavy Structural Timber Chassis", "Hand-Turned Wooden Wheels", "Mythological Narrative Carvings", "Load-Bearing Axle Joinery"],
-    craftDetails: "Preserving rare guild knowledge found only in a handful of artisan families across Western India.",
-    image: "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80",
-    accentNote: "Devotional Monument"
-  },
-  {
-    id: "sangeda-craft",
-    name: "Sangeda Woodturning Art",
-    division: "Vaastukalaa",
-    divisionLabel: "Vaastukalaa Craft Division",
-    tagline: "Precision rotational woodturning and classical lacquer work.",
-    description: "The time-honored Gujarati art of lathe-turned wooden pillars, balusters, table legs, and jhula supports characterized by smooth concentric contours.",
-    deliverables: ["Centric Spindle Turning", "Fluted & Spiral Contours", "Hand-Finished Satin Luster", "Architectural Balustrades"],
-    craftDetails: "Turned by hand on indigenous lathe chucks by master artisans with intuitive tactile precision.",
-    image: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=1200&q=80",
-    accentNote: "Rotational Mastery"
-  },
-  {
-    id: "decorative-elements",
-    name: "Decorative Wooden Elements & Jaalis",
-    division: "Vaastukalaa",
-    divisionLabel: "Vaastukalaa Craft Division",
-    tagline: "Tactile relief panels, wooden brackets, and ceiling medallions.",
-    description: "Custom geometric and floral jaali partitions, coffered wooden ceiling beams, carved cornice moldings, and heirloom wall panels.",
-    deliverables: ["Architectural Partition Screens", "Bespoke Ceiling Beam Coffer Systems", "Intricate Wall Art Medallions", "Custom Antique Inlays"],
-    craftDetails: "Translating traditional Gujarati stepwell motifs and jali patterns into contemporary spatial dividers.",
-    image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
-    accentNote: "Spatial Filigree"
   },
   {
     id: "customized-carving",
@@ -374,7 +290,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     description: "Translating custom sketches, family insignias, sacred motifs, or bespoke architectural textures into solid teak or rosewood masterpieces.",
     deliverables: ["Artisan Sample Carvings", "1:1 Scale Paper Stencil Layouts", "Client In-Progress Atelier Reviews", "Hand-Polished Final Installation"],
     craftDetails: "Sculpted completely by hand using traditional carbon steel gouges without robotic CNC homogenization.",
-    image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80",
+    image: "step4.jpeg",
     accentNote: "Artisan Signature"
   },
   {
@@ -386,7 +302,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     description: "Curated heirloom artifacts including brass-banded Gujarati pataras (dowry chests), carved mirror frames, bookstands, and devotional accessories.",
     deliverables: ["Authentic Brass Hardware", "Solid Wood Joinery", "Natural Carnauba Wax Polish", "Archival Longevity"],
     craftDetails: "Functional craft pieces that grow richer with patina over decades of household living.",
-    image: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=1200&q=80",
+    image: "step7.jpeg",
     accentNote: "Living Heirloom"
   }
 ];

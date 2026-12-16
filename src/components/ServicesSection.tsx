@@ -42,6 +42,68 @@ const CONSULTING_CHILDREN = [
   },
 ];
 
+
+const EXTRA_CONSULTING_SERVICES: ServiceItem[] = [
+  {
+    "id": "zonal-energy",
+    "name": "Zonal Energy",
+    "division": "bello",
+    "divisionLabel": "Spatial Energy Consulting",
+    "tagline": "Creating harmony through thoughtful spatial planning.",
+    "image": "वास्तु पंचतत्व puzzle wheel.png",
+    "accentNote": "Spatial Harmony",
+    "description": "Feeling low or surrounded by negative energy? ✨ Our Zone Energy Remedy is designed to help transform negative vibrations into positive energy, restore inner balance, and welcome peace, confidence, and positivity into your space.",
+    "deliverables": [
+      "Directional Zone Assessment",
+      "Spatial Layout Analysis",
+      "Traditional Vastu Review",
+      "Personalised Recommendations"
+    ],
+    "craftDetails": "Combining traditional spatial concepts with architectural planning and natural elements."
+  },
+  {
+    "id": "palm-reading",
+    "name": "Palm Reading",
+    "division": "bello",
+    "divisionLabel": "Palmistry Consulting",
+    "tagline": "Discover the symbolic stories written in your hands.",
+    "image": "Vibrant Palm Reading Chart.png",
+    "accentNote": "Personal Insight",
+    "description": "Your palm holds more than just lines; it carries stories of your past, whispers of your present, and possibilities waiting to unfold in your future. Let me read what your hands have to reveal. ✨🔮",
+    "deliverables": [
+      "Palm Line Analysis",
+      "Personality Reflection",
+      "Career & Life Reflection",
+      "Personalised Consultation"
+    ],
+    "craftDetails": "A traditional symbolic practice intended for reflection rather than scientific prediction."
+  },
+  {
+    "id": "numerology",
+    "name": "Numerology",
+    "division": "bello",
+    "divisionLabel": "Numerology Consulting",
+    "tagline": "Exploring the symbolic language of numbers.",
+    "image": "Neon Numerology Zodiac Mandala Wallpaper.png",
+    "accentNote": "Numerical Harmony",
+    "description": "Your numbers reveal the path ahead! 🔢✨ Understand your present, explore your future, and transform negative influences into positive possibilities with personalized numerology remedies.",
+    "deliverables": [
+      "Birth Date Analysis",
+      "Name Numerology",
+      "Life Path Interpretation",
+      "Business Name Consultation"
+    ],
+    "craftDetails": "Traditional numerical symbolism offers a framework for reflection, not verified predictions."
+  }
+];
+
+const ALL_SERVICES: ServiceItem[] = [
+  ...SERVICES_DATA.filter(service =>
+    !EXTRA_CONSULTING_SERVICES.some(extra => extra.id === service.id)
+  ),
+  ...EXTRA_CONSULTING_SERVICES,
+];
+
 const normalizeText = (value: string) =>
   value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
@@ -52,9 +114,12 @@ const findConsultingService = (
 
   if (!child) return undefined;
 
-  const belloServices = SERVICES_DATA.filter(
+  const belloServices = ALL_SERVICES.filter(
     service => service.division === 'bello'
   );
+
+  const exactMatch = belloServices.find(service => service.id === childId);
+  if (exactMatch) return exactMatch;
 
   return belloServices.find(service => {
     const searchableText = normalizeText(
@@ -84,7 +149,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
     useState<Category>('all');
 
   const [selectedServiceId, setSelectedServiceId] =
-    useState<string>(SERVICES_DATA[0]?.id ?? '');
+    useState<string>(ALL_SERVICES[0]?.id ?? '');
 
   const [consultingExpanded, setConsultingExpanded] =
     useState(false);
@@ -92,13 +157,13 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
   const [selectedConsultingChild, setSelectedConsultingChild] =
     useState<string | null>(null);
 
-  const filteredServices = SERVICES_DATA.filter(service => {
+  const filteredServices = ALL_SERVICES.filter(service => {
     if (activeCategory === 'all') return true;
     return service.division === activeCategory;
   });
 
   const activeService: ServiceItem | undefined =
-    SERVICES_DATA.find(service => service.id === selectedServiceId);
+    ALL_SERVICES.find(service => service.id === selectedServiceId);
 
   const selectedChildService = selectedConsultingChild
     ? findConsultingService(selectedConsultingChild)
@@ -115,7 +180,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
     setSelectedConsultingChild(null);
 
     if (category === 'bello') {
-      const firstBelloService = SERVICES_DATA.find(
+      const firstBelloService = ALL_SERVICES.find(
         service => service.division === 'bello'
       );
 
@@ -123,7 +188,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
         setSelectedServiceId(firstBelloService.id);
       }
     } else {
-      const firstService = SERVICES_DATA.find(service =>
+      const firstService = ALL_SERVICES.find(service =>
         category === 'all'
           ? true
           : service.division === category
@@ -206,7 +271,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                   : 'text-[#1C4039] hover:text-[#007E70]'
               }`}
             >
-              All Disciplines ({SERVICES_DATA.length})
+              All Disciplines ({ALL_SERVICES.length})
             </button>
 
             <button
@@ -369,7 +434,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                             }`}
                           >
                             {service.division === 'bello'
-                              ? 'Architecture'
+                              ? service.divisionLabel
                               : 'Vaastukalaa Craft'}
                           </span>
 
@@ -418,7 +483,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
 
             ) : activeCategory === 'bello' && !displayService ? (
 
-              /* Placeholder when no matching service exists in SERVICES_DATA */
+              /* Placeholder when no matching service exists in ALL_SERVICES */
               <div className="bg-white border-2 border-[#D4F0E8] p-8 sm:p-12 shadow-xl min-h-[300px] flex flex-col items-center justify-center text-center">
                 <div className="w-16 h-16 bg-[#EDF9F6] flex items-center justify-center mb-5">
                   <Eye className="w-8 h-8 text-[#02AE88]" />
@@ -433,7 +498,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                 <p className="text-sm text-[#1C4039] leading-relaxed max-w-md">
                   Details for this consulting discipline are being
                   prepared. Please add its service information to
-                  SERVICES_DATA to display the complete overview.
+                  ALL_SERVICES to display the complete overview.
                 </p>
               </div>
 
@@ -537,7 +602,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                   No services available
                 </h3>
                 <p className="text-sm text-[#1C4039] mt-2">
-                  Please add services to your SERVICES_DATA.
+                  Please add services to your ALL_SERVICES.
                 </p>
               </div>
             )}
